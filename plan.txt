@@ -14,7 +14,9 @@ and also this "fx-ES PLUS Emulator Subscription for Windows" : https://web.archi
 keep two build, original , since it's already working stable
 [testing] original improved with claude
 
-
+---
+data .exe to check (i don't know their security ?) : https://tiplanet.org/forum/archives_list.php?cat=Utilitaires+PC+92psc
+---
 # here are other project working on this
 
 1. already working stable : https://github.com/kishyassin/casio-fx-991es-emulator
