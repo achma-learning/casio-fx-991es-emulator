@@ -15,7 +15,8 @@ keep two build, original , since it's already working stable
 [testing] original improved with claude
 
 ---
-data .exe to check (i don't know their security ?) : https://tiplanet.org/forum/archives_list.php?cat=Utilitaires+PC+92psc
+2nd edition : https://tiplanet.org/forum/archives_voir.php?id=2638579
+more data .exe to check (i don't know their security ?) : https://tiplanet.org/forum/archives_list.php?cat=Utilitaires+PC+92psc
 ---
 # here are other project working on this
 
