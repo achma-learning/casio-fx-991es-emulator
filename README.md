@@ -1,5 +1,6 @@
 # casio-fx-991es-emulator
 A Windows-based emulator for the Casio fx-991ES Plus calculator
+FX-991ES PLUS C, Year: 2013, Version: 4
 
 ![alt text]({7BAFBA03-C60A-4BD0-9951-E28918AA0BF8}.png)
 
