@@ -1,6 +1,6 @@
 i like this version a lot, i think of this
 
-make it linux compatible
+make it linux compatible : debian / fedora (for now)
 improve it ?
 
 it already working so ...
