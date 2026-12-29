@@ -1,0 +1,27 @@
+i like this version a lot, i think of this
+
+make it linux compatible
+improve it ?
+
+it already working so ...
+
+keep two build, original 
+[testing] original improved with claude
+
+
+# here are other project working on this
+
+1. already working stable : https://github.com/kishyassin/casio-fx-991es-emulator
+https://github.com/Itay2805/fx991es-hacking
+https://github.com/user202729/fxesplus
+https://github.com/orgs/fxesdev/repositories
+https://github.com/fxesdev/CasioEmuX
+https://github.com/user202729/CasioEmu
+https://github.com/LBPHacker/CasioEmu/tree/master
+https://github.com/topics/casio-calculators?o=desc&s=updated
+
+https://github.com/Chimexcmb2009/fxesplus
+https://github.com/Chimexcmb2009/CasioEmu
+https://github.com/Chimexcmb2009/casio-calculator-hacking
+https://github.com/Chimexcmb2009/U8DevTool
+
