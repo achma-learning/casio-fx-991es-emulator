@@ -34,3 +34,11 @@ https://github.com/Chimexcmb2009/CasioEmu
 https://github.com/Chimexcmb2009/casio-calculator-hacking
 https://github.com/Chimexcmb2009/U8DevTool
 
+---
+plan :
+create release with original file from original repo v0
+
+and in all release give two option :
+original file from original repo "https://github.com/kishyassin/casio-fx-991es-emulator" + code is 00000000000000000000000000000000
+plus our update improved version
+
