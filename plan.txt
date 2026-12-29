@@ -1,9 +1,9 @@
 i like this version a lot, i think of this
 
 make it linux compatible : debian / fedora (for now)
-improve it ?
+improve it ? use "https://github.com/morluto/rea"
 
-it already working so ...
+it already working so 
 
 search here for older builds : https://web.archive.org/web/20260000000000*/https://edu.casio.com/softwarelicense/index.php
 especially the "fx-ES PLUS Emulator" : https://web.archive.org/web/*/https://edu.casio.com/products/classroom/fxesplusemuv300/
