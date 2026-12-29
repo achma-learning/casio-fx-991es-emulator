@@ -1,5 +1,7 @@
 i like this version a lot, i think of this
 
+here is the different version i have : https://archive.org/details/fx_ES_PLUS_Emulator_Subscription_for_fx_991ES_PLUS_C_2nd_edition_Ver.5.00_a
+
 make it linux compatible : debian / fedora (for now)
 improve it ? use "https://github.com/morluto/rea"
 
