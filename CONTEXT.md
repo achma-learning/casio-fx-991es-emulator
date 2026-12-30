@@ -67,7 +67,7 @@ The repo is a fork of `kishyassin/casio-fx-991es-emulator`, which only held Casi
 - The years "2013" and "2019" in two names do not match the PDF dates (2020 and 2024).
 - Renaming a manual breaks its link in `index.html`.
 - `doc/instructions.txt` names an `emulator.exe` that does not exist.
-- The Casio installer has no digital signature. The v5.00 one hosted on the Internet Archive is signed by Casio, and its hash matches the signature.
+- The Casio v4.00 installer is unsigned and was tampered with: the program it installs (`Data2.cab`) differs by 9 bytes from Casio's own copy (`Data1.cab`). See `doc/how-it-works.md` §6. The v5.00 installer on the Internet Archive is signed by Casio, and its hash matches the signature.
 
 ## 7. Current State
 - **Last shipped:** the web calculator, the list of manuals and these docs.

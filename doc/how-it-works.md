@@ -19,7 +19,7 @@ fx-991ES PLUS C Emulator Ver.4.00.exe     14.2 MB, an InstallShield launcher
     │   ├── emulatorusersguide.pdf        the user's guide
     │   ├── license.rtf ... license.rtf21 the licence, in 22 files
     │   └── Microsoft libraries           MFC, C++ 2010, GDI+
-    └── Data2.cab                         1 file: the window program, a second time
+    └── Data2.cab                         1 file: a changed copy of the window program (see section 6)
 ```
 
 So the 14 MB file is mostly packaging. The calculator itself is the four files below.
@@ -107,11 +107,20 @@ From the stored value, it should show 5.898 × 10⁻¹⁰. The true answer is 5.
 
 It is called **cancellation**: subtracting two close numbers loses precision, on any machine.
 
-## 6. Is this file safe and authentic?
+## 6. Is this file authentic? No
 
-- The installer has **no digital signature**, so its origin cannot be proven. The version 5.00 installer that was checked is signed by Casio.
-- The names, dates and texts inside all match a Casio product. Nothing suspicious was seen, but this was not a full security check.
-- The file on kishyassin's release page is identical to the one here (SHA-256 `78a5b28f…b1e3984`).
+**The program that gets installed is not the one Casio built.** Someone changed it and repacked the installer.
+
+- The package holds two copies of the window program. They have the same size, name and build date (8 April 2013), but **9 bytes of code differ**.
+- The first copy is in `Data1.cab` with Casio's other 40 files. The changed copy is alone in `Data2.cab`, added at the end.
+- The installer's own list of files (number 42, after the 41 of `Data1.cab`) points to the changed copy. The original stays in the package, unused.
+- The installer has no digital signature. The version 5.00 installer that was checked is signed by Casio.
+
+A shared "activation key" made only of zeros suggests that the change concerns the licence **[?]**. This study did not look into what the 9 bytes do. No other sign of tampering was seen, but this was not a security check.
+
+The file on kishyassin's release page is identical to the one here (SHA-256 `78a5b28f…b1e3984`), so the change was already there. **For a program you can trust, get the emulator from [Casio](https://edu.casio.com/intl/software/emulators/product/es_plus/).**
+
+*How to find this yourself:* unpack both `.cab` files, then compare the two programs with `sha256sum`. If a single byte differs, the two results have nothing in common.
 
 ## 7. What could be better, and where
 
@@ -120,7 +129,7 @@ It is called **cancellation**: subtracting two close numbers loses precision, on
 | Windows only, 32-bit | [casio-emu-rs](https://github.com/devilAPI/casio-emu-rs): Linux, Windows, macOS, browser |
 | Two window sizes, ×2 and ×3 | casio-emu-rs resizes freely |
 | Needs C++ 2010 and MFC libraries | the web calculator here needs only a browser |
-| Unsigned installer | Casio's current version, from Casio |
+| Changed and unsigned installer | Casio's current version, from Casio |
 | English menus only | the web calculator here is in French |
 
 **Why the `.exe` itself is not modified.** Its licence forbids copying, modifying (article 2.2), reverse engineering (2.1) and distributing it, even for free (2.3). It would also be the hard way: the source code is not available, so each change means patching machine code.
