@@ -30,6 +30,12 @@ _Changes since the last version._
 ### Removed
 - `README.md`: steps to run the Windows installer with a shared activation key. It is paid software, so it is not coming back. `(33732b7)`
 
+### Security
+- `README.md`, `doc/how-it-works.md`: warn that the version 4.00 `.exe` installs a program with 9 changed bytes, not Casio's own. `(8a47b74)`
+
+### Broken
+- `fx-991ES PLUS C Emulator Ver.4.00.exe` is still in the repository, although changed and unsigned. Get the emulator from Casio instead. `(a61bade)`
+
 ---
 
 ## 2026-12-30 — release idea
