@@ -23,6 +23,12 @@ _Changes since the last version._
 - `tests/calc.test.js`: engine tests, including worked examples from the Casio guide. `(17200e6)`
 - `CONTEXT.md`: what an AI assistant needs to know before editing. `(fb43563)`
 
+### Changed
+- `README.md`: now presents the web calculator and lists the manuals; Casio's emulator is linked at Casio. `(33732b7)`
+
+### Removed
+- `README.md`: steps to run the Windows installer with a shared activation key. It is paid software, so it is not coming back. `(33732b7)`
+
 ---
 
 ## 2026-12-30 — release idea
