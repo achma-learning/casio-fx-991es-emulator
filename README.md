@@ -48,19 +48,23 @@ Not there yet: statistics, matrices, vectors, integrals and complex mode.
 
 ## Manuals
 
-In French, on Casio's site: [PDF](https://www.casio.com/content/dam/casio/global/support/manuals/calculators/pdf/004-fr/f/fx-570ESPLUS_991ESPLUS_FR.pdf) or [online](https://support.casio.com/global/fr/calc/manual/fx-570ESPLUS_991ESPLUS_fr/). In this repository:
+Not sure which model you have? See [which fx-991ES is which](./doc/versions.md): the **C** is the Canadian version and has more functions than the PLUS.
+
+In French, on Casio's site: [fx-991ES PLUS C, online](https://support.casio.com/global/fr/calc/manual/fx-115ESPLUS_991ESPLUSC_fr/). For the fx-991ES PLUS: [PDF](https://www.casio.com/content/dam/casio/global/support/manuals/calculators/pdf/004-fr/f/fx-570ESPLUS_991ESPLUS_FR.pdf) or [online](https://support.casio.com/global/fr/calc/manual/fx-570ESPLUS_991ESPLUS_fr/). In this repository:
 
 | Manual | Language | Pages |
 |---|---|---|
+| [fx-991ES PLUS C, 1st edition](<./manual/fx-991ES PLUS C - Users Guide (first edition, 2012).pdf>) | English | 59 |
+| [fx-991ES PLUS C, 2nd edition](<./manual/2019 manuel fx-115ESPLUS_991ESPLUSC_EN.pdf>) | English | 106 |
 | [fx-991ES PLUS, 2nd edition](<./manual/CASIO-fx-570ES-PLUS-fx-991ES-PLUS-fx-9910NG-PLUS-Users-Guide.pdf>) | English | 84 |
 | [fx-991ES PLUS, 1st edition](<./manual/fx-570_991ES_PLUS_EN.pdf>) | English | 46 |
 | [fx-991ES PLUS](<./manual/Casio-fx-570ES-PLUS-fx-991ES-PLUS-User-Guide (1).pdf>) | Portuguese | 48 |
-| [fx-991ES PLUS C](<./manual/2019 manuel fx-115ESPLUS_991ESPLUSC_EN.pdf>) | English | 106 |
 | [fx-991ES](<./manual/casio-fx-115es-fx-991es-user-guide.pdf>) | English | 75 |
 | [fx-991ES](<./manual/casio-fx-115es-fx-991es-user-guide (1).pdf>) | Spanish | 75 |
 | [fx-991ES](<./manual/casio-fx-991es-user-guide.pdf>) | Chinese | 76 |
 | [Learning Mathematics with ES PLUS](<./manual/learning-mathematics-with-es-plus-series-scientific-h6ufai7lbv.pdf>) (activity book) | English | 172 |
-| [Casio's Windows emulator](<./manual/2013 manuel fx-ES PLUS Emulator Subscription.pdf>) | 20+ languages, with French | 92 |
+| [Casio's emulator, version 4.00](<./manual/fx-ES PLUS Emulator Ver.4 - Users Guide (2013).pdf>) | 20+ languages, with French | 182 |
+| [Casio's emulator, version 5.00](<./manual/2013 manuel fx-ES PLUS Emulator Subscription.pdf>) | 20+ languages, with French | 92 |
 
 The [`manual`](./manual) folder also has an appendix of examples, a comparison of models and a 2006-2007 catalogue.
 

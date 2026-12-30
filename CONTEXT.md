@@ -28,7 +28,8 @@ The repo is a fork of `kishyassin/casio-fx-991es-emulator`, which only held Casi
 - `app.js` — keys, keyboard, history, memory, forms. Calls `FX`.
 - `style.css` — light and dark colours, phone layout.
 - `tests/calc.test.js` — engine tests. The "manual examples" come from the Casio guide.
-- `manual/` — 14 PDF files. Names can mislead, see §6.
+- `doc/versions.md` — names of the calculators and emulators, and what the C adds.
+- `manual/` — 16 PDF files. Names can mislead, see §6.
 - `plan.txt` — the owner's notes and links. Theirs: do not rewrite.
 - `doc/how-it-works.md` — study of the Casio v4.00 `.exe`: its parts, the nX-U8/100 processor, the memory map.
 - `doc/preview.png` — the README screenshot, a real capture of the page.
@@ -64,16 +65,18 @@ The repo is a fork of `kishyassin/casio-fx-991es-emulator`, which only held Casi
 - `.nojekyll` makes GitHub Pages serve the files as they are.
 - `manual/` names: the "(1)" files are not copies. One is Portuguese (570ES/991ES PLUS), the other Spanish (115ES/991ES). `casio-fx-991es-user-guide.pdf` is Chinese.
 - One real duplicate: `Casio-fx-570ES-PLUS-and-fx-991ES-PLUS-Users-Guide.pdf` and `casio-fx-570es-plus-fx-991es-plus-user-guide.pdf`. The page links to neither.
-- The years "2013" and "2019" in two names do not match the PDF dates (2020 and 2024).
+- "2013 manuel fx-ES PLUS Emulator Subscription" is the guide of version 5.00, made in 2020. The guide from 2013 is "fx-ES PLUS Emulator Ver.4".
 - Renaming a manual breaks its link in `index.html`.
 - `doc/instructions.txt` names an `emulator.exe` that does not exist.
 - The Casio v4.00 installer is unsigned and was tampered with: the program it installs (`Data2.cab`) differs by 9 bytes from Casio's own copy (`Data1.cab`). See `doc/how-it-works.md` §6. The v5.00 installer on the Internet Archive is signed by Casio, and its hash matches the signature.
 
 ## 7. Current State
-- **Last shipped:** the web calculator, the list of manuals and these docs.
-- **Working on now:** choosing what goes in the first release.
+- **Focus:** the fx-991ES PLUS and PLUS C, first editions, and version 4.00 of the emulator. Version 5.00 (2nd editions) goes to a separate repository.
+- **Last shipped:** the web calculator, the manuals, the study of the emulator and these docs.
+- **Working on now:** stabilising. The owner has not yet confirmed that the web calculator works for them, so nothing is marked known good.
 - **Next up:** turn on GitHub Pages; decide what to do with Casio's files; pick a licence for the new code.
-- **Not there yet, compared with a fx-991ES PLUS:** statistics, matrices, vectors, complex mode, base-n, integrals and derivatives, cubic equations and systems.
+- **Not there yet, compared with a fx-991ES PLUS:** statistics, matrices, vectors, complex mode, base-n, integrals and derivatives, cubic equations and systems. Also missing from the C: remainder, FACT, GCD, LCM, Π, INEQ, VERIFY, DIST, PreAns.
+- **Look:** the owner prefers a layout close to the real calculator. The web page has its own layout. Draw keys in CSS; do not copy Casio's pictures or logo.
 
 ## 8. Update Protocol (Verbatim)
 > **For the AI Assistant:** When asked to "Update CONTEXT.md":
