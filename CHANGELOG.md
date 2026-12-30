@@ -22,6 +22,8 @@ _Changes since the last version._
 - List of manuals on the page, with language and page count, because the file names do not tell. `(17200e6)`
 - `tests/calc.test.js`: engine tests, including worked examples from the Casio guide. `(17200e6)`
 - `doc/how-it-works.md`: how the version 4.00 emulator works inside, for students who want to learn from it. `(04fed04)`
+- `manual/`: guides of the fx-991ES PLUS C (first edition, 2012) and of the version 4.00 emulator (2013): the ones for this exact model were missing. `(fc1fd99)`
+- `doc/versions.md`: which fx-991ES is which, and the functions that only the C has. `(fc1fd99)`
 - `CONTEXT.md`: what an AI assistant needs to know before editing. `(fb43563)`
 
 ### Changed
