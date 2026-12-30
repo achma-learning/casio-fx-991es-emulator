@@ -16,6 +16,12 @@ A Windows-based emulator for the Casio fx-991ES Plus calculator
 
 ---
 
+## Manuals:
+- [fx-991ES PLUS C User's Guide](<doc/fx-991ES PLUS C - Users Guide (first edition, 2012).pdf>): how to use the calculator. First edition, in English, also on [Casio's site](https://support.casio.com/pdf/004/fx-115_991ES_PLUS_C_E.pdf).
+- [fx-ES PLUS Emulator User's Guide](<doc/fx-ES PLUS Emulator Ver.4 - Users Guide (2013).pdf>): keyboard shortcuts, zoom, screen capture and key log. In many languages, including French.
+
+---
+
 ## Enjoy!
 Start using the emulator to simulate the functions of the Casio fx-991ES Plus C calculator.
 
