@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Calculatrice scientifique et manuels fx-991ES PLUS</title>
+<meta name="description" content="Calculatrice scientifique gratuite pour les étudiants, dans le navigateur, avec les manuels de la Casio fx-991ES PLUS.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Calculatrice scientifique</h1>
+  <p>Gratuite, sans installation, sur Linux, Windows, Mac et téléphone. Elle suit les règles de calcul de la fx-991ES PLUS.</p>
+</header>
+<main>
+  <section id="calculator" aria-label="Calculatrice">
+    <div id="screen">
+      <div id="state"><span id="unit-shown">Deg</span><span id="memory-shown" hidden>M</span></div>
+      <input id="entry" type="text" inputmode="none" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Calcul">
+      <output id="result" for="entry">0</output>
+    </div>
+    <div id="units" role="group" aria-label="Unité d'angle">
+      <button type="button" data-unit="Deg">Degrés</button>
+      <button type="button" data-unit="Rad">Radians</button>
+      <button type="button" data-unit="Gra">Grades</button>
+    </div>
+    <div id="functions" class="keys"></div>
+    <div id="digits" class="keys"></div>
+  </section>
+
+  <aside>
+    <h2>Historique</h2>
+    <p id="no-history">Vos calculs s'affichent ici. Cliquez sur un calcul pour le reprendre.</p>
+    <ol id="history"></ol>
+  </aside>
+
+  <section class="tool">
+    <h2>Équation du second degré</h2>
+    <form id="equation">
+      <label>a <input name="a" autocomplete="off" required></label>
+      <span>x² +</span>
+      <label>b <input name="b" autocomplete="off" required></label>
+      <span>x +</span>
+      <label>c <input name="c" autocomplete="off" required></label>
+      <span>= 0</span>
+      <button>Résoudre</button>
+    </form>
+    <div id="solutions" role="status"></div>
+  </section>
+
+  <section class="tool">
+    <h2>Tableau de valeurs</h2>
+    <form id="table">
+      <label>f(x) = <input name="f" class="wide" autocomplete="off" required></label>
+      <label>début <input name="start" value="0" autocomplete="off" required></label>
+      <label>fin <input name="end" value="5" autocomplete="off" required></label>
+      <label>pas <input name="step" value="1" autocomplete="off" required></label>
+      <button>Calculer</button>
+    </form>
+    <div id="values" role="status"></div>
+  </section>
+
+  <section class="tool">
+    <h2>Écrire un calcul au clavier</h2>
+    <ul class="plain">
+      <li><kbd>Entrée</kbd> calcule, <kbd>Échap</kbd> efface. <code>*</code>, <code>/</code> et <code>-</code> deviennent ×, ÷ et −.</li>
+      <li>Fonctions : <code>sin(30)</code>, <code>sqrt(2)</code>, <code>ln(3)</code>, <code>pi</code>. La virgule et le point sont tous deux acceptés.</li>
+      <li>Logarithme de base 2 : <code>log(2;16)</code>. Arrangements et combinaisons : <code>10P4</code>, <code>10C4</code>.</li>
+      <li><code>6÷2(1+2)</code> donne 1, comme sur la fx-991ES PLUS : la multiplication sans signe passe avant ÷.</li>
+    </ul>
+  </section>
+
+  <section class="tool" id="manuels">
+    <h2>Manuels</h2>
+    <h3>fx-991ES PLUS</h3>
+    <ul class="links">
+      <li><a href="https://www.casio.com/content/dam/casio/global/support/manuals/calculators/pdf/004-fr/f/fx-570ESPLUS_991ESPLUS_FR.pdf">Mode d'emploi, 2nd edition</a> <span>français, PDF chez Casio</span></li>
+      <li><a href="https://support.casio.com/global/fr/calc/manual/fx-570ESPLUS_991ESPLUS_fr/">Mode d'emploi en ligne</a> <span>français, site de Casio</span></li>
+      <li><a href="manual/CASIO-fx-570ES-PLUS-fx-991ES-PLUS-fx-9910NG-PLUS-Users-Guide.pdf">User's Guide, 2nd edition</a> <span>anglais, 84 pages</span></li>
+      <li><a href="manual/fx-570_991ES_PLUS_EN.pdf">User's Guide, 1re édition</a> <span>anglais, 46 pages</span></li>
+      <li><a href="manual/Casio-fx-570ES-PLUS-fx-991ES-PLUS-User-Guide%20(1).pdf">Guia do Usuário</a> <span>portugais, 48 pages</span></li>
+      <li><a href="manual/2019%20manuel%20fx-115ESPLUS_991ESPLUSC_EN.pdf">fx-991ES PLUS C, User's Guide</a> <span>anglais, 106 pages</span></li>
+    </ul>
+    <h3>Ancienne fx-991ES</h3>
+    <ul class="links">
+      <li><a href="manual/casio-fx-115es-fx-991es-user-guide.pdf">User's Guide</a> <span>anglais, 75 pages</span></li>
+      <li><a href="manual/casio-fx-115es-fx-991es-user-guide%20(1).pdf">Guía del usuario</a> <span>espagnol, 75 pages</span></li>
+      <li><a href="manual/casio-fx-991es-user-guide.pdf">用戶說明書</a> <span>chinois, 76 pages</span></li>
+      <li><a href="manual/Casio-fx-115ES-fx-570ES-fx-991ES-Appendix.pdf">Annexe avec les exemples</a> <span>plusieurs langues, 52 pages</span></li>
+    </ul>
+    <h3>Pour aller plus loin</h3>
+    <ul class="links">
+      <li><a href="manual/learning-mathematics-with-es-plus-series-scientific-h6ufai7lbv.pdf">Learning Mathematics with ES PLUS</a> <span>livre d'activités, anglais, 172 pages</span></li>
+      <li><a href="manual/2013%20manuel%20fx-ES%20PLUS%20Emulator%20Subscription.pdf">Émulateur Casio pour Windows, mode d'emploi</a> <span>dont français, 92 pages</span></li>
+      <li><a href="manual/Casio-Standard-Scientific-Calculators-Specifications-Comparison.pdf">Comparaison des modèles</a> <span>anglais, 1 page</span></li>
+      <li><a href="manual/Casio-General-Catalogue-2006-2007.pdf">Catalogue Casio 2006-2007</a> <span>anglais, 16 pages</span></li>
+    </ul>
+  </section>
+
+  <section class="tool">
+    <h2>L'émulateur officiel de Casio</h2>
+    <p>Pour la copie exacte de la calculatrice sous Windows, Casio propose un <a href="https://edu.casio.com/intl/software/emulators/product/es_plus/">essai gratuit de 90 jours</a>. Une vraie calculatrice reste le meilleur choix pour les examens.</p>
+  </section>
+</main>
+<footer>Projet indépendant, sans lien avec Casio. Les manuels appartiennent à Casio.</footer>
+<noscript>La calculatrice a besoin de JavaScript.</noscript>
+<script src="calc.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
