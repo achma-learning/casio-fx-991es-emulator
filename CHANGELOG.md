@@ -21,6 +21,7 @@ _Changes since the last version._
 - Quadratic equation solver with Δ and complex solutions, and a table of values for f(x). `(17200e6)`
 - List of manuals on the page, with language and page count, because the file names do not tell. `(17200e6)`
 - `tests/calc.test.js`: engine tests, including worked examples from the Casio guide. `(17200e6)`
+- `doc/how-it-works.md`: how the version 4.00 emulator works inside, for students who want to learn from it. `(04fed04)`
 - `CONTEXT.md`: what an AI assistant needs to know before editing. `(fb43563)`
 
 ### Changed

@@ -1,5 +1,5 @@
 # casio-fx-991es-emulator — AI Context File
-_Last synced: 2026-12-30 @ 17200e6_
+_Last synced: 2026-12-30 @ 04fed04_
 
 ## 1. What This Is (Plain English)
 - **In one sentence:** a free scientific calculator that opens in a web browser and calculates like a Casio fx-991ES PLUS, with the Casio manuals next to it.
