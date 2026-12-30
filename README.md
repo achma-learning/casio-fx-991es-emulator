@@ -68,6 +68,10 @@ The [`manual`](./manual) folder also has an appendix of examples, a comparison o
 
 Want the exact calculator on Windows? Get it from [Casio](https://edu.casio.com/intl/software/emulators/product/es_plus/), with a 90-day free trial. The version 4.00 installer in this repository comes from the [original project](https://github.com/kishyassin/casio-fx-991es-emulator) this one was forked from. It is Casio's paid software and needs a Casio licence.
 
+## How does it work inside?
+
+[How the emulator works](./doc/how-it-works.md) takes the version 4.00 `.exe` apart, from the file to the processor, with exercises.
+
 ## What's new
 
 A calculator that runs in the browser, on any system. [Full changelog →](./CHANGELOG.md)

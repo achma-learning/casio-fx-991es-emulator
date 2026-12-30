@@ -30,6 +30,7 @@ The repo is a fork of `kishyassin/casio-fx-991es-emulator`, which only held Casi
 - `tests/calc.test.js` — engine tests. The "manual examples" come from the Casio guide.
 - `manual/` — 14 PDF files. Names can mislead, see §6.
 - `plan.txt` — the owner's notes and links. Theirs: do not rewrite.
+- `doc/how-it-works.md` — study of the Casio v4.00 `.exe`: its parts, the nX-U8/100 processor, the memory map.
 - `doc/preview.png` — the README screenshot, a real capture of the page.
 - `fx-991ES PLUS C Emulator Ver.4.00.*`, `original-zip/`, `doc/instructions.txt` — Casio's Windows software and the original fork's notes.
 
@@ -39,6 +40,7 @@ The repo is a fork of `kishyassin/casio-fx-991es-emulator`, which only held Casi
 - A change in `calc.js` needs a test. When unsure of a rule, the manual decides (page 75, "Calculation Priority Sequence").
 - Text shown on the page is in French. Code, comments and docs are in English.
 - Put results in the page with `textContent` or `el()`, never `innerHTML`.
+- Do not patch the `.exe`. For a real emulator that can be changed, use `devilAPI/casio-emu-rs` (GPL-3.0, no firmware included).
 - Casio's software is copyrighted and its licence forbids redistribution (`License.rtf`, article 2.3, in Casio's v4 package). Do not promote it, repackage it, or publish an activation key or a way around activation. Link to Casio's own download.
 
 ## 6. Fragile Bits & Landmines
